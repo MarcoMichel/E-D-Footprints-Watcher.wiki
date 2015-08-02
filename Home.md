@@ -9,3 +9,5 @@ To track your journeys, you need a little application on the PC you are playing 
 See installation how to install the Watcher.
 
 See Quick Start for a short briefing on how to youse E:D-Footprints.
+
+**Currently E:D-Footprints is in a test phase!**
