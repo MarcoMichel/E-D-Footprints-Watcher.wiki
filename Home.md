@@ -7,6 +7,6 @@ E:D-Footprints has a web page where you can see, in which system you have been, 
 
 To track your journeys, you need a little application on the PC you are playing Elite Dangerous. The E:D-Footprints-Watcher. The Watcher detects, when you jump to another system. 
 
-See Quick Start for a short briefing on how to install E:D-Footprints-Watcher and youse E:D-Footprints.
+See [Quick Start](https://github.com/ZeroSense/E-D-Footprints-Watcher/wiki/Quick-Start) for a short briefing on how to install E:D-Footprints-Watcher and youse E:D-Footprints.
 
 **Currently E:D-Footprints is in a test phase!**
