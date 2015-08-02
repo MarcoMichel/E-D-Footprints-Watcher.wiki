@@ -18,7 +18,7 @@ It is always safe to unzip a new version on top of your old version. Data files 
 
 ## register and activate
 
-When you first start E:D-Footprints-Watcher a registration dialog will appear:
+When you first start E:D-Footprints-Watcher a registration dialog will appear. Please fill out the following fields:
 
 * _Commander name_: Your Commanders name in Elite Dangerous.
 * _Commander e-mail_: Your e-mail adress. Is used to send you an activation e-mail.
@@ -27,3 +27,10 @@ When you first start E:D-Footprints-Watcher a registration dialog will appear:
 
 **Note:**
 Setting log level to verbose and collecting informations from the log file is the same process, most trading tools for Elite Dangerous works. 
+After updating the game Elite Dangerous, the log level is mostly no longer set to verbose. So take care and restart E:D-Footprints-Watcher after updating the game Elite Dangerous.
+
+When you safe the settings with the _Save_-Button. The registration process will start.
+
+You will receive an e-mail with an activation link. Please follow that link to activate your account.
+
+Please restart E:D-Footprints-Watcher to start collecting your footprints.
