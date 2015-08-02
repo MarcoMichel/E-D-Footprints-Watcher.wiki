@@ -37,3 +37,8 @@ _Game config file_: The config file of Elite Dangerous. Normaly, the location is
 **Note:**
 Setting log level to verbose and collecting informations from the log file is the same process, most trading tools for Elite Dangerous works. 
 After updating the game Elite Dangerous, the log level is mostly no longer set to verbose. So take care and restart E:D-Footprints-Watcher after updating the game Elite Dangerous.
+
+## collecting footprints
+
+When you start E:D-Footprints-Watcher after your succesfull registration and activation, it will start collecting your footprints, while you are playing the game. 
+On startup, the Watcher will check, if it can reach the E:D-Footprints-Server and if verbose logging is set.
