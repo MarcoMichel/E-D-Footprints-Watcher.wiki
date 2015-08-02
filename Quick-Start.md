@@ -43,4 +43,6 @@ After updating the game Elite Dangerous, the log level is mostly no longer set t
 When you start E:D-Footprints-Watcher after your succesfull registration and activation, it will start collecting your footprints, while you are playing the game. 
 On startup, the Watcher will check, if it can reach the E:D-Footprints-Server and if verbose logging is set.
 
+On the [web page](http://5.45.101.79:9080/) of E:D-Footprints, select your commanders name und see your footprints.
+
 **Have fun.**
