@@ -1,6 +1,6 @@
 Welcome to the E:D-Footprints wiki!
 
-E:D-Footprints is an application to track your journeys in the game Elite Dangerous.
+E:D-Footprints is an application to track your journeys in the game [Elite Dangerous](https://www.elitedangerous.com/).
 You can see, which systems you have already visited. A feature, the game is missing.
 
 E:D-Footprints has a web page where you can see your footprints in the game. The adress is [http://5.45.101.79:9080/](http://5.45.101.79:9080/)
