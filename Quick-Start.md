@@ -8,7 +8,7 @@ There are 3 steps to use E:D-Footprints:
 
 First, you must download and install the E:D-Footprints-Watcher.
 
-*  Download the latest release from the Releases page
+*  Download the latest release from the [release page](https://github.com/ZeroSense/E-D-Footprints-Watcher/releases)
 * Unzip it to a directory of your choice - there is no installer
 * Double-click _E-D-Footprints-Watcher.exe_
 * On the first run, a registration and settings dialog will appear
