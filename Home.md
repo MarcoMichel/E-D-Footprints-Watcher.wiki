@@ -5,7 +5,7 @@ You can see, which systems you have already visited. A feature, the game is miss
 
 E:D-Footprints has a web page where you can see your footprints in the game. The adress is [http://5.45.101.79:9080/](http://5.45.101.79:9080/)
 
-To track your journeys, you need a little application on the PC you are playing Elite Dangerous. The E:D-Footprints-Watcher. The watcher detects, when you jump to another system. 
+To track your journeys, you need a little application on the PC you are playing Elite Dangerous. The E:D-Footprints-Watcher. The Watcher detects, when you jump to another system. 
 See installation how to install the Watcher.
 
 See Quick Start for a short briefing on how to youse E:D-Footprints.
