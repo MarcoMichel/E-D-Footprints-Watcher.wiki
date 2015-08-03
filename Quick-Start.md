@@ -22,6 +22,8 @@ When you first start E:D-Footprints-Watcher a registration dialog will appear.
 
 * Please fill out the following fields:
 
+***
+
 _Commander name_: Your Commanders name in Elite Dangerous.
 
 _Commander e-mail_: Your e-mail adress. Is used to send you an activation e-mail.
@@ -29,6 +31,8 @@ _Commander e-mail_: Your e-mail adress. Is used to send you an activation e-mail
 _Directory to watch_: The directory, on your PC, where the log file of Elite Dangerous is. Normaly, the location is "{your-home-directory}/AppData/Local/Frontier_Developments/Products/FORC-FDEV-D-1010/Logs". With the log file, the watcher detects, when you jump to another system.
 
 _Game config file_: The config file of Elite Dangerous. Normaly, the location is "{your-home-directory}/AppData/Local/Frontier_Developments/Products/FORC-FDEV-D-1010/AppConfig.xml". The log level must be set to _verbose_ in this file. Only with log level verbose, the Watcher can detect a jump to another system in the log file. The watcher will check, if log level verbose is set.
+
+***
 
 * When you safe the settings with the _Save_-Button. The registration process will start.
 * You will receive an e-mail with an activation link. Please follow that link to activate your account.
