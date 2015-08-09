@@ -1,4 +1,4 @@
-Welcome to the E:D-Footprints wiki!
+Welcome to the E:D-Footprints WIKI!
 
 E:D-Footprints is an application to track your journeys in the game [Elite Dangerous](https://www.elitedangerous.com/).
 You can see, which systems you have already visited. A feature, the game is missing.
