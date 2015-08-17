@@ -13,7 +13,7 @@ E:D-Footprints is a web application and is running in your favorite browser, on 
 Have a second device (e.g. tablet) beside your screen on which you play Elite Dangerous. Track, comment and share your and others journey without leaving the game.
 Have a look at E:D-Footprints on [http://5.45.101.79:9080/](http://5.45.101.79:9080/)
 
-To track your journeys, you need a little application on the PC you are playing Elite Dangerous. The E:D-Footprints-Watcher. The Watcher detects, when you jump to another system . and sends an event to the web application-
+To track your journeys automatically, you need a little application on the PC you are playing Elite Dangerous. The E:D-Footprints-Watcher. The Watcher detects, when you jump to another system and sends an event to the web application.
 
 See [Quick Start](https://github.com/ZeroSense/E-D-Footprints-Watcher/wiki/Quick-Start) for a short briefing on how to install E:D-Footprints-Watcher and use E:D-Footprints.
 
