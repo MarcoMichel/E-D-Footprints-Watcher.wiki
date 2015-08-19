@@ -11,7 +11,7 @@ Send a SOS signal when you are in trouble.
 
 E:D-Footprints is a web application and is running in your favorite browser, on your PC, tablet and smartphone.
 Have a second device (e.g. tablet) beside your screen on which you play Elite Dangerous. Track, comment and share your and others journey without leaving the game.
-Have a look at E:D-Footprints on [http://5.45.101.79:9080/](http://5.45.101.79:9080/)
+Have a look at E:D-Footprints on [http://edfootprints.discoveration.de](http://edfootprints.discoveration.de)
 
 To track your journeys automatically, you need a little application on the PC you are playing Elite Dangerous. The E:D-Footprints-Watcher. The Watcher detects, when you jump to another system and sends an event to the web application.
 
