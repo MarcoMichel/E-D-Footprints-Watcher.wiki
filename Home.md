@@ -8,9 +8,6 @@ Write comments for the systems you have visited and see the comments of other co
 Share the experiences you make in deep space with the rest of the world. 
 See in real time who is jumping to which system.
 
-E:D-Footprints is a web application and is running in your favorite browser, on your PC, tablet and smartphone.
-Have a second device (e.g. tablet) beside your screen on which you play Elite Dangerous. Track, comment and share your and others journey without leaving the game.
-
 The main features are
 * See a list of all systems you have visited
 * Write a comment to every system you have visited
@@ -19,6 +16,9 @@ The main features are
 * See a map of your visited systems and the jumps you have made between the systems
 * Send a SOS signal when you are in trouble
 * See in real time in an event stream who is jumping to which system, who is discovering which system and who is sending SOS
+
+E:D-Footprints is a web application and is running in your favorite browser, on your PC, tablet and smartphone.
+Have a second device (e.g. tablet) beside your screen on which you play Elite Dangerous. Track, comment and share your and others journey without leaving the game.
 
 Have a look at E:D-Footprints on [http://edfootprints.discoveration.de](http://edfootprints.discoveration.de)
 
