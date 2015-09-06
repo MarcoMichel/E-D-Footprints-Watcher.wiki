@@ -12,7 +12,7 @@ The main features are
 * See a list of all systems you have visited
 * Write a comment to every system you have visited
 * Tag the systems you have visited
-* Filter the list of visited systems by systm name, tag or comment
+* Filter the list of visited systems by system name, tag or comment
 * See a map of your visited systems and the jumps you have made between the systems
 * Send a SOS signal when you are in trouble
 * See in real time in an event stream who is jumping to which system, who is discovering which system and who is sending SOS
